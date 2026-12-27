@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spoke • Bike service desk</title><link rel="stylesheet" href="/src/style.css"></head>
+<body><header><strong>✳ spoke</strong><small>BIKE WORKSHOP &nbsp; / &nbsp; DEMO</small></header>
+<main><section><h1>Find your fix<span>.</span></h1>
+<p>Compare workshop services by budget and turnaround.</p>
+<div class="filters">
+<label>Budget<select id="budget"><option value="1000">Any price</option><option value="35">Up to $35</option><option value="65">Up to $65</option><option value="100">Up to $100</option></select></label>
+<label>Turnaround<select id="time"><option value="168">Any time</option><option value="2">Within 2 hours</option><option value="6">Within 6 hours</option><option value="24">Within 24 hours</option></select></label>
+</div>
+<small id="count" aria-live="polite"></small><div id="rows"></div></section>
+<aside><small>✳ &nbsp; TENSORPASS AI CONNECT</small><h2>Ask the workshop</h2>
+<p id="state" role="status">Checking wallet…</p>
+<button id="connect" hidden>Connect AI Wallet</button>
+<form><label for="prompt">Your question</label>
+<textarea id="prompt" required maxlength="400" rows="4">I have a flat tyre and $40. How soon can I ride again?</textarea>
+<p>Your provider receives your question and tool results. Account limits or charges may apply. Leave out personal details.</p>
+<button id="send" disabled>Ask with wallet ↗</button></form>
+<p id="trace" role="status"></p><div id="answer" aria-live="polite"></div>
+<hr><small>READ-ONLY MCP TOOL</small>
+<p>Test the same catalogue tool with the selected filters. No AI account needed.</p>
+<button id="probe">Run list_services →</button>
+<output id="result"></output>
+</aside></main><footer>Fictional catalogue · USD prices and estimated hours · No bookings</footer>
+<script type="module" src="/src/main.ts"></script></body></html>
