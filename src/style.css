@@ -1,0 +1,167 @@
+* {
+	box-sizing: border-box;
+}
+body {
+	margin: auto;
+	padding: 0 5%;
+	max-width: 1220px;
+	background: #faf9f3;
+	color: #182922;
+	font:
+		16px / 1.45 system-ui,
+		sans-serif;
+}
+header,
+article,
+.filters,
+main {
+	display: flex;
+	justify-content: space-between;
+	gap: 18px;
+}
+header,
+footer {
+	align-items: center;
+	padding: 22px 0;
+	border-bottom: 1px solid #ccd3c9;
+}
+strong {
+	font:
+		bold 32px Arial,
+		sans-serif;
+	letter-spacing: -2px;
+}
+small,
+label {
+	font: bold 12px monospace;
+	letter-spacing: 1px;
+}
+main {
+	align-items: start;
+	margin: 42px 0;
+	gap: 6%;
+}
+section {
+	flex: 1;
+}
+h1,
+h2 {
+	font:
+		bold clamp(44px, 6vw, 80px) / 1 Arial,
+		sans-serif;
+	letter-spacing: -0.06em;
+	margin: 0;
+}
+span {
+	color: #e65424;
+}
+h2 {
+	font-size: 34px;
+	margin-top: 24px;
+}
+p,
+footer {
+	color: #53625b;
+	margin: 6px 0;
+	font-size: 14px;
+}
+.filters {
+	margin: 26px 0;
+}
+label {
+	flex: 1;
+}
+select,
+button,
+textarea {
+	display: block;
+	width: 100%;
+	border: 1px solid #bdc7be;
+	background: white;
+	color: inherit;
+	padding: 12px;
+	font: 15px system-ui;
+	border-radius: 9px;
+	margin-top: 8px;
+}
+article {
+	border-top: 1px solid #ccd3c9;
+	padding: 14px 0;
+}
+article div + div {
+	text-align: right;
+	white-space: nowrap;
+}
+article p {
+	margin: 3px 0;
+}
+aside {
+	width: 36%;
+	background: #153d32;
+	color: white;
+	padding: 30px;
+	border-radius: 20px;
+}
+aside small,
+output {
+	color: #d5fa85;
+}
+aside p {
+	color: #d0ddd6;
+	margin: 12px 0;
+}
+form,
+output {
+	display: block;
+	margin-top: 20px;
+}
+textarea {
+	color: #182922;
+	resize: vertical;
+}
+button {
+	background: #d5fa85;
+	color: #153d32;
+	font-weight: 700;
+	cursor: pointer;
+	border: none;
+}
+button:hover {
+	background: white;
+}
+button:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
+[hidden] {
+	display: none;
+}
+hr {
+	border: 0;
+	border-top: 1px solid #477064;
+	margin: 24px 0;
+}
+#answer,
+output {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+output {
+	font-size: 14px;
+}
+output:empty {
+	margin: 0;
+}
+@media (max-width: 800px) {
+	main {
+		display: block;
+		margin: 24px 0;
+	}
+	aside {
+		width: 100%;
+		margin-top: 20px;
+	}
+	header small {
+		font-size: 10px;
+	}
+}
